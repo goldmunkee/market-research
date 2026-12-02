@@ -1,0 +1,4 @@
+# Market activity monitor
+Upload all files including .github/workflows/collect.yml to a new GitHub repository. Enable Pages from main / root. In Actions, run Collect market observations manually once. Check Settings > Actions > General if write permissions are blocked. Scheduled runs are best effort every five minutes; GitHub may delay them. If Pages does not refresh after automated commits, view the JSON directly in the repository or configure a Pages deployment workflow. The collector uses XIVAPI search and Universalis; live API behavior has not been tested. Observations are not proof of automation. Public repository data is visible to anyone.
+
+The dashboard and CSV show a rolling 24-hour window; history.json retains all observed changes. Previous observation and review timestamps are retained for comparison.
