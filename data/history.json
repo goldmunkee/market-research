@@ -94479,6 +94479,36 @@
       "old": 62937,
       "previousObserved": "2026-12-07T12:26:09.277563+00:00",
       "previousReview": 1796644863
+    },
+    {
+      "item": "Courtly Lover's Blade",
+      "retainer": "Luvi-two",
+      "price": 117571,
+      "review": 1796646173,
+      "observed": "2026-12-07T12:28:10.415969+00:00",
+      "old": 117582,
+      "previousObserved": "2026-12-07T12:27:08.659409+00:00",
+      "previousReview": 1796644690
+    },
+    {
+      "item": "Courtly Lover's War Quoits",
+      "retainer": "Luvi-five",
+      "price": 139032,
+      "review": 1796646376,
+      "observed": "2026-12-07T12:28:10.415969+00:00",
+      "old": 139038,
+      "previousObserved": "2026-12-07T12:27:08.659409+00:00",
+      "previousReview": 1796644883
+    },
+    {
+      "item": "Courtly Lover's War Quoits",
+      "retainer": "Luvi-one",
+      "price": 139032,
+      "review": 1796646376,
+      "observed": "2026-12-07T12:28:10.415969+00:00",
+      "old": 139038,
+      "previousObserved": "2026-12-07T12:27:08.659409+00:00",
+      "previousReview": 1796644883
     }
   ],
   "latest": {
@@ -94543,7 +94573,7 @@
       "retainer": "Luvi-five",
       "price": 99304,
       "review": 1796633559,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49263:6966506564979358": {
       "item": "Courtly Lover's Rapier",
@@ -94956,7 +94986,7 @@
       "retainer": "Luvi-three",
       "price": 202938,
       "review": 1796585682,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49266:6966506565059496": {
       "item": "Courtly Lover's War Scythe",
@@ -95019,14 +95049,14 @@
       "retainer": "Luvi-one",
       "price": 131533,
       "review": 1796633587,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49261:6966506565326033": {
       "item": "Courtly Lover's Astrometer",
       "retainer": "Luvi-one",
       "price": 113422,
       "review": 1796644885,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49263:6966506565326034": {
       "item": "Courtly Lover's Rapier",
@@ -95152,7 +95182,7 @@
       "retainer": "Luvi-three",
       "price": 172856,
       "review": 1796644903,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49252:6966506565460789": {
       "item": "Courtly Lover's Partisan",
@@ -95346,16 +95376,16 @@
     "49265:6966506565326042": {
       "item": "Courtly Lover's War Quoits",
       "retainer": "Luvi-five",
-      "price": 139038,
-      "review": 1796644883,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "price": 139032,
+      "review": 1796646376,
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49255:6966506565460673": {
       "item": "Courtly Lover's Scepter",
       "retainer": "Luvi-four",
       "price": 139432,
       "review": 1796646176,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49311:6966506565531124": {
       "item": "Courtly Lover's Choker of Fending",
@@ -95432,7 +95462,7 @@
       "retainer": "Luvi-four",
       "price": 303506,
       "review": 1796633473,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49257:6966506565624686": {
       "item": "Courtly Lover's Codex",
@@ -95509,7 +95539,7 @@
       "retainer": "Luvi-seven",
       "price": 96442,
       "review": 1796646237,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49270:6966506565648882": {
       "item": "Courtly Lover's Shield",
@@ -95530,7 +95560,7 @@
       "retainer": "Luvi-seven",
       "price": 111152,
       "review": 1796644905,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49319:6966506565708059": {
       "item": "Courtly Lover's Wristlet of Healing",
@@ -95565,7 +95595,7 @@
       "retainer": "Luvi-six",
       "price": 148842,
       "review": 1796633250,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49263:6966506565708181": {
       "item": "Courtly Lover's Rapier",
@@ -95619,9 +95649,9 @@
     "49262:6966506565724258": {
       "item": "Courtly Lover's Blade",
       "retainer": "Luvi-two",
-      "price": 117582,
-      "review": 1796644690,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "price": 117571,
+      "review": 1796646173,
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49306:6966506565708006": {
       "item": "Courtly Lover's Earrings of Fending",
@@ -95663,14 +95693,14 @@
       "retainer": "Luvi-one",
       "price": 155850,
       "review": 1796644695,
-      "observed": "2026-12-07T12:26:09.277563+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49274:6966506565708074": {
       "item": "Courtly Lover's Breeches of Fending",
       "retainer": "Luvi-five",
       "price": 279554,
       "review": 1796646208,
-      "observed": "2026-12-07T12:26:09.277563+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49316:6966506565750785": {
       "item": "Courtly Lover's Wristlet of Fending",
@@ -95710,58 +95740,58 @@
     "49265:6966506565624680": {
       "item": "Courtly Lover's War Quoits",
       "retainer": "Luvi-one",
-      "price": 139038,
-      "review": 1796644883,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "price": 139032,
+      "review": 1796646376,
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49266:6966506565724266": {
       "item": "Courtly Lover's War Scythe",
       "retainer": "Luvi-eight",
       "price": 303506,
       "review": 1796633473,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49269:6966506565724238": {
       "item": "Courtly Lover's Filbert Brush",
       "retainer": "Luvi-eight",
       "price": 131533,
       "review": 1796633587,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49264:6966506565624693": {
       "item": "Courtly Lover's Gunblade",
       "retainer": "Luvi-one",
       "price": 172856,
       "review": 1796644903,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49250:6966506565624691": {
       "item": "Courtly Lover's Baghnakhs",
       "retainer": "Luvi-six",
       "price": 98418,
       "review": 1796633482,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49261:6966506565460823": {
       "item": "Courtly Lover's Astrometer",
       "retainer": "Luvi-six",
       "price": 113422,
       "review": 1796644885,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49255:6966506565624684": {
       "item": "Courtly Lover's Scepter",
       "retainer": "Luvi-four",
       "price": 139432,
       "review": 1796646176,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49260:6966506565461037": {
       "item": "Courtly Lover's Pistol",
       "retainer": "Luvi-one",
       "price": 99304,
       "review": 1796633559,
-      "observed": "2026-12-07T12:27:08.659409+00:00"
+      "observed": "2026-12-07T12:28:10.415969+00:00"
     },
     "49252:6966506565708128": {
       "item": "Courtly Lover's Partisan",
@@ -95785,5 +95815,5 @@
       "observed": "2026-12-07T12:25:17.950890+00:00"
     }
   },
-  "lastRun": "2026-12-07T12:27:08.659409+00:00"
+  "lastRun": "2026-12-07T12:28:10.415969+00:00"
 }
